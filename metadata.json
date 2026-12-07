@@ -1,0 +1,6 @@
+{
+  "name": "Helena Vasconcelos — Psicologia Clínica",
+  "description": "Atendimento psicológico clínico pautado pela escuta qualificada, ética profissional e sigilo. Consultório presencial e atendimento online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
